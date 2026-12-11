@@ -1,13 +1,13 @@
 // ==UserScript==
 // @name         YouTube 视频页回到顶部按钮
-// @namespace    https://github.com/Noctyn/yt-top
+// @namespace    https://github.com/Noctyn/youtube-back-to-top
 // @version      1.0.0
 // @description  在 YouTube 视频播放页右下角添加一个与原生 UI 风格一致的“回到顶部”悬浮按钮，支持深色/浅色主题自适应与 SPA 路由切换。
 // @author       Noctyn
-// @homepageURL  https://github.com/Noctyn/yt-top
-// @supportURL   https://github.com/Noctyn/yt-top/issues
-// @updateURL    https://raw.githubusercontent.com/Noctyn/yt-top/main/youtube-back-to-top.user.js
-// @downloadURL  https://raw.githubusercontent.com/Noctyn/yt-top/main/youtube-back-to-top.user.js
+// @homepageURL  https://github.com/Noctyn/youtube-back-to-top
+// @supportURL   https://github.com/Noctyn/youtube-back-to-top/issues
+// @updateURL    https://raw.githubusercontent.com/Noctyn/youtube-back-to-top/main/youtube-back-to-top.user.js
+// @downloadURL  https://raw.githubusercontent.com/Noctyn/youtube-back-to-top/main/youtube-back-to-top.user.js
 // @match        https://www.youtube.com/*
 // @icon         https://www.youtube.com/favicon.ico
 // @grant        GM_addStyle

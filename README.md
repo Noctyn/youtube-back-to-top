@@ -1,4 +1,4 @@
-# YouTube Back to Top (`yt-top`)
+# YouTube Back to Top
 
 一个轻量级的油猴（Tampermonkey / Violentmonkey）用户脚本，用于在 YouTube 视频播放页右下角添加一个与原生 UI 风格高度一致的「回到顶部」悬浮按钮。
 
@@ -19,7 +19,7 @@
 1. 在浏览器中安装 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/) 扩展。
    > Chrome / Edge 用户请确保已在扩展详情页开启「允许运行用户脚本」（或开发者模式）。
 2. 点击下方链接即可直接拉起扩展安装页面：
-   - 👉 **[点击安装 `youtube-back-to-top.user.js`](https://raw.githubusercontent.com/Noctyn/yt-top/main/youtube-back-to-top.user.js)**
+   - 👉 **[点击安装 `youtube-back-to-top.user.js`](https://raw.githubusercontent.com/Noctyn/youtube-back-to-top/main/youtube-back-to-top.user.js)**
 
 ### 方式二：手动安装
 
